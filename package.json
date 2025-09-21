@@ -4,10 +4,10 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon src/server.js",
+    "start": "npm run production",
     "seed": "node scripts/seed.js",
     "clean": "rm -rf build && mkdir build",
-    "build-babel": "babel ./src",
+    "build-babel": "babel ./src --out-dir build/src",
     "build": "npm run build-babel",
     "production": "npm run build && cross-env BUILD_MODE=production node ./build/src/server.js"
   },
